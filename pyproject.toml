@@ -1,0 +1,9 @@
+[project]
+name = "notes-to-obsidian"
+version = "0.1.0"
+requires-python = ">=3.9"
+dependencies = [
+    "anthropic",
+    "faster-whisper",
+    "python-dotenv",
+]

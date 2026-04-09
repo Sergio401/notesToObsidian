@@ -1,0 +1,16 @@
+.env
+system_prompt.txt
+com.usuario.voicetoobsidian.plist
+
+# Logs
+*.log
+
+# Python / uv
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+
+# macOS
+.DS_Store
